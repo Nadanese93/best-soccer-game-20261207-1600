@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derby Senja — Senja FC vs Bulan FC</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #160f2e;
+    height: 100%;
+    overflow: hidden;
+    font-family: sans-serif;
+  }
+  #wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #160f2e;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: min(720px, calc(100vh - 34px));
+    display: block;
+    background: #2b1a4d;
+  }
+  #status {
+    color: #e2e8f0;
+    font-size: 14px;
+    line-height: 34px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 1280px;
+    width: 100%;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status">Derby Senja — Senja FC vs Bulan FC. Tekan Enter untuk kickoff.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
